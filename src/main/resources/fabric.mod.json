@@ -6,7 +6,7 @@
   "description": "Server-side Fabric builder bot with task queue and future AI planner.",
   "authors": ["Bifyp"],
   "contact": { "homepage": "https://github.com/Bifyp/BuilderBot" },
-  "license": "MIT",
+  "license": "LicenseRef-Proprietary",
   "environment": "server",
   "entrypoints": { "main": ["dev.bifyp.builderbot.BuilderBotMod"] },
   "depends": { "fabricloader": ">=0.16.0", "minecraft": ">=1.21.8", "fabric-api": "*", "java": ">=21" }
